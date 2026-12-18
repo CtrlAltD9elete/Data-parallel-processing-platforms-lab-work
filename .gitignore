@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Тимчасові службові каталоги PySpark
+_win_pyspark_fix/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Великі файли датасету Online Retail II (~96 МБ)
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+# ОС та IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
